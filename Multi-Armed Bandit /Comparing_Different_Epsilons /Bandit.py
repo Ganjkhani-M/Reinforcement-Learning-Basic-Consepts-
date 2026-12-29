@@ -8,7 +8,7 @@ class Bandit:
     
     def pull(self):
         #return np.random.random() < self.q
-        return np.random.randn() + self.q
+        return np.random.randn() + self.q # Gaussian Dis. with variance = 1, and mean = self.q
         
     def update(self, x):
         reward = x
