@@ -10,6 +10,7 @@ class Bandit:
         return np.random.random() < self.q
         # Insted of this reward, we can use the reward obtained from a normal distribution using the following code:
         # return np.random.random() + self.q
+        # Using the abow eq. we are using Gaussian distribution with mean 'q' and variance '1'.
     
     def update(self, x):
         reward = x
