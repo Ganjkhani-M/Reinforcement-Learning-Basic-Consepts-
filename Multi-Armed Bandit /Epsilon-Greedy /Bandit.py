@@ -8,6 +8,8 @@ class Bandit:
     
     def pull(self):
         return np.random.random() < self.q
+        # Insted of this reward, we can use the reward obtained from a normal distribution using the following code:
+        # return np.random.random() + self.q
         
     def update(self, x):
         reward = x
